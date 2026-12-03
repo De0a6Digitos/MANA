@@ -1,0 +1,3 @@
+MANÁ — protótipo 0.1
+Para gerar o APK: crie um repositório GitHub, envie todos os arquivos desta pasta, incluindo .github/workflows/apk.yml. Abra Actions > Gerar APK MANÁ > Run workflow (ou aguarde a execução acionada pelo envio). Após a execução bem-sucedida, baixe MANA-APK em Artifacts, extraia e instale app-debug.apk no Android. O APK de depuração não é uma versão de publicação na Play Store.
+Conteúdo: seis lições autorais sobre Gênesis, perguntas, flashcards, narração Android, progresso local, coleção de doze emblemas. Não inclui texto integral da Bíblia. Os emblemas são desenhos artísticos aprovados para o aplicativo, não brasões oficiais bíblicos. Sem sincronização online ou notificações nesta versão.
